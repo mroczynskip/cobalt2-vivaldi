@@ -1,3 +1,5 @@
+[![Install from Vivaldi Themes](https://img.shields.io/badge/Install%20from-Vivaldi%20Themes-ef3939?style=for-the-badge&logo=vivaldi&logoColor=white)](https://themes.vivaldi.net/themes/eZXvo4nXJOW)
+
 # cobalt2-vivaldi
 
 A Cobalt2 theme port for the Vivaldi browser.
